@@ -43,6 +43,7 @@ jobs:
             FLAGS="--check-jobs"
           fi
           node scripts/sync-sheets.cjs $FLAGS
+          npm run sync:notices
         env:
           VITE_GOOGLE_MAPS_API_KEY: ${{ secrets.VITE_GOOGLE_MAPS_API_KEY }}
           VITE_GOOGLE_GEOCODING_API_KEY: ${{ secrets.VITE_GOOGLE_GEOCODING_API_KEY }}
@@ -53,7 +54,7 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "chore: sync company data and job postings"
-          file_pattern: "public/data/companies.json"
+          file_pattern: "public/data/companies.json public/data/notices.json"
 
       - name: Build
         run: npm run build

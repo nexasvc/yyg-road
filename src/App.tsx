@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import NoticePopup from './components/Notice/NoticePopup';
 import MapContainer from './components/Map/MapContainer';
 import Sidebar from './components/Layout/Sidebar';
 import MobileOverlay from './components/Layout/MobileOverlay';
@@ -73,6 +74,7 @@ function App() {
 
   return (
     <div className="h-screen w-screen flex overflow-hidden bg-white">
+      <NoticePopup />
       {/* Desktop Sidebar Container (md:flex) */}
       <div className="hidden md:flex h-full flex-shrink-0 relative z-30">
         <motion.div 

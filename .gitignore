@@ -67,6 +67,7 @@ public/assets/logos/*
 
 public/data/*
 !public/data/companies.json.example
+!public/data/notices.json
 
 # =========================
 # Misc

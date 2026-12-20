@@ -8,7 +8,9 @@
     "build": "tsc && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "sync": "node scripts/sync-sheets.cjs"
+    "sync": "node scripts/sync-sheets.cjs && npm run sync:notices",
+    "sync:notices": "node scripts/sync-notices.cjs",
+    "test:notices": "node --test scripts/notices.test.cjs"
   },
   "dependencies": {
     "@googlemaps/markerclusterer": "^2.6.2",
